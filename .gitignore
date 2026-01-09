@@ -1,67 +1,113 @@
-# Flutter/Dart/Pub related
-.dart_tool/
-.packages
-.pub-cache/
-.pub/
-build/
-flutter_export_environment.sh
-generated_plugin_registrant.dart
+# # Flutter/Dart/Pub related
+# .dart_tool/
+# .packages
+# .pub-cache/
+# .pub/
+# build/
+# flutter_export_environment.sh
+# generated_plugin_registrant.dart
 
-# Android
-android/.gradle/
-android/app/build/
-android/local.properties
-android/app/**/*.iml
+# # Android
+# android/.gradle/
+# android/app/build/
+# android/local.properties
+# android/app/**/*.iml
 
-# iOS
-ios/Pods/
-ios/.symlinks/
-ios/Flutter/Flutter.framework
-ios/Flutter/Flutter.podspec
-ios/Runner.xcworkspace/
-ios/Runner/GeneratedPluginRegistrant.*
-ios/Flutter/Generated.xcconfig
+# # iOS
+# ios/Pods/
+# ios/.symlinks/
+# ios/Flutter/Flutter.framework
+# ios/Flutter/Flutter.podspec
+# ios/Runner.xcworkspace/
+# ios/Runner/GeneratedPluginRegistrant.*
+# ios/Flutter/Generated.xcconfig
 
-# Linux
-linux/flutter/
-linux/flutter_export_environment.sh
-linux/build/
+# # Linux
+# linux/flutter/
+# linux/flutter_export_environment.sh
+# linux/build/
 
-# macOS
-macos/Flutter/GeneratedPluginRegistrant.*
-macos/Flutter/Flutter.framework
-macos/Flutter/Flutter.podspec
-macos/Flutter/ephemeral/
-macos/Flutter/Flutter.xcworkspace/
-macos/Flutter/Flutter.xcconfig
-macos/build/
+# # macOS
+# macos/Flutter/GeneratedPluginRegistrant.*
+# macos/Flutter/Flutter.framework
+# macos/Flutter/Flutter.podspec
+# macos/Flutter/ephemeral/
+# macos/Flutter/Flutter.xcworkspace/
+# macos/Flutter/Flutter.xcconfig
+# macos/build/
 
-# Windows
-windows/flutter/
-windows/flutter_export_environment.bat
-windows/CMakeLists.txt.user
-windows/build/
+# # Windows
+# windows/flutter/
+# windows/flutter_export_environment.bat
+# windows/CMakeLists.txt.user
+# windows/build/
 
-# Web
-web/flutter_service_worker.js
+# # Web
+# web/flutter_service_worker.js
 
-# IDEs
-.idea/
+# # IDEs
+# .idea/
+# *.iml
+# *.ipr
+# *.iws
+# .vscode/
+
+# # OS Files
+# .DS_Store
+# Thumbs.db
+# desktop.ini
+# *~
+
+# # Logs
+# logs/
+# *.log
+
+# # Temporary files
+# *.swp
+# *.lock
+#=================
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
 *.iml
 *.ipr
 *.iws
-.vscode/
+.idea/
 
-# OS Files
-.DS_Store
-Thumbs.db
-desktop.ini
-*~
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
 
-# Logs
-logs/
-*.log
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
 
-# Temporary files
-*.swp
-*.lock
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
