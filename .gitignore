@@ -1,0 +1,67 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+flutter_export_environment.sh
+generated_plugin_registrant.dart
+
+# Android
+android/.gradle/
+android/app/build/
+android/local.properties
+android/app/**/*.iml
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Runner.xcworkspace/
+ios/Runner/GeneratedPluginRegistrant.*
+ios/Flutter/Generated.xcconfig
+
+# Linux
+linux/flutter/
+linux/flutter_export_environment.sh
+linux/build/
+
+# macOS
+macos/Flutter/GeneratedPluginRegistrant.*
+macos/Flutter/Flutter.framework
+macos/Flutter/Flutter.podspec
+macos/Flutter/ephemeral/
+macos/Flutter/Flutter.xcworkspace/
+macos/Flutter/Flutter.xcconfig
+macos/build/
+
+# Windows
+windows/flutter/
+windows/flutter_export_environment.bat
+windows/CMakeLists.txt.user
+windows/build/
+
+# Web
+web/flutter_service_worker.js
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+*.swp
+*.lock
